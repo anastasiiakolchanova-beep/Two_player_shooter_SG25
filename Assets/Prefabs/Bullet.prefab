@@ -144,6 +144,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Bullet
   hurtAmount: 1
   destroyOnTouch: 1
+  destroyOutsideScreen: 1
 --- !u!50 &6461344974895252204
 Rigidbody2D:
   serializedVersion: 5
